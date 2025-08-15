@@ -1,0 +1,15 @@
+File 1 data
+
+Readable & Efficient – Python’s clean syntax lets you focus on logic rather than complex code.
+Versatile Libraries – Use NumPy for math, Pandas for data, and SciPy for science!
+Algorithm Mastery – Ideal for learning sorting, recursion, and dynamic programming with ease.
+Competitive Coding – Python’s speed and built-in functions make it great for coding contests.
+Automate Repetitive Tasks – Write scripts to scrape data, organize files, or solve puzzles faster.
+
+File 2 data
+
+Data Structures Made Easy – Lists, dictionaries, and sets simplify complex problem-solving.
+AI & Machine Learning – Solve real-world problems using TensorFlow, PyTorch, and scikit-learn
+Math & Optimization – Solve equations, simulations, and graphs with SymPy and Matplotlib.
+Debugging & Testing – Python’s pdb and pytest help you refine solutions efficiently.
+Scalability – From small scripts to large systems, Python grows with your problem-solving skills.
